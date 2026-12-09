@@ -1,1 +1,1 @@
-# Parking-Management-System
+The Parking Lot Management System is a Java program that manages vehicle parking records. It allows users to add, display, and search vehicles, park vehicles, and mark them as exited. It uses classes, constructors, arrays, methods, loops, and switch statements to perform different operations through a simple menu.
